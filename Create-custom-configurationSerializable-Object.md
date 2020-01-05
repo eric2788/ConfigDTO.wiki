@@ -36,8 +36,8 @@ public class Rectangle implements ConfigurationSerializable {
     }
     
     public static Rectangle deserialize(Map<String, Object> map){ // don't forget to add this static method !!
-        int length = (Integer)map.get("length");
-        int width = (Integer)map.get("width");
+        double length = (Double)map.get("length");
+        double width = (Double)map.get("width");
         return new Rectangle(length, width);
     }
 
