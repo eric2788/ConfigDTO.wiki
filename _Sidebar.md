@@ -1,1 +1,1 @@
-[How to use as Dependency](https://github.com/eric2788/ConfigDTO/blob/master/README.md)
+[Dependency](https://github.com/eric2788/ConfigDTO/blob/master/README.md)
