@@ -1,4 +1,4 @@
-Access an enum is simple, just does what you do on basic data access.
+Access an enum is simple, just do what you do on basic data access.
 
 Here's your Yaml:
 
