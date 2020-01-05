@@ -55,3 +55,9 @@ Here's the result
 
 ![result](https://i.gyazo.com/c9263c4ca6965e21b88d07f546841487.gif)
 
+## Reload config
+
+```java
+manager.reload(Config.class); // reload the config to cache
+cf = manager.getConfig(Config.class); // get the latest config to instance
+```
