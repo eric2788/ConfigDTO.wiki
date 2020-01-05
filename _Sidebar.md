@@ -1,0 +1,1 @@
+[How to use as Dependency](https://github.com/eric2788/ConfigDTO/readme.md)
