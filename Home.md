@@ -2,7 +2,7 @@ Welcome to the ConfigDTO wiki!
 
 Here's the index
 
-1. [Basic data access](/Basic-data-access)
+1. [Basic data access](wiki/Basic-data-access)
 2. [Access data with custom object](/Access-data-with-custom-object)
 3. [Access Enum](/Access-Enum)
 4. [Access ConfigurationSerializable (Location, ItemStack... etc)](/Access-ConfigurationSerializable)
