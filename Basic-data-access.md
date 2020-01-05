@@ -50,4 +50,4 @@ then, in your onEnable():
 ```
 
 Here's the result
-![result](https://media.discordapp.net/attachments/415882741092057088/663314683226357760/unknown.png)
+![result](https://media.discordapp.net/attachments/415882741092057088/663315689347612682/unknown.png)
