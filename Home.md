@@ -5,5 +5,6 @@ Here's the index
 1. Basic data access
 2. Access data with custom object
 3. Access Enum
-4. Access configurationSerializable (Location, ItemStack... etc)
-5. Access yaml as message 
+4. Access ConfigurationSerializable (Location, ItemStack... etc)
+5. Access Yaml as message 
+6. Create custom configurationSerializable Object
