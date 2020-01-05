@@ -76,7 +76,7 @@ Here's the result
 
 ![result](https://media.discordapp.net/attachments/415882741092057088/663316783620423680/unknown.png)
 
-### Custom Object with Collection
+### Custom Object with Collections
 
 Now here what's your Yaml became
 ```yaml
@@ -152,4 +152,4 @@ In your onEnable():
 
 Here's the result
 
-![result2](https://media.discordapp.net/attachments/415882741092057088/663318304517128202/unknown.png?width=1442&height=81)
+![result2](https://media.discordapp.net/attachments/415882741092057088/663318904663310336/unknown.png)
