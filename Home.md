@@ -6,5 +6,6 @@ Here's the index
 2. Access data with custom object
 3. Access Enum
 4. Access ConfigurationSerializable (Location, ItemStack... etc)
+5. Save the yaml with object properties
 5. Access Yaml as message 
 6. Create custom configurationSerializable Object
