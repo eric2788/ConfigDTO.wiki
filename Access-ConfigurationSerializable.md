@@ -1,7 +1,8 @@
 To access a ConfigurationSerializable object, make sure the object you want to access has extended ConfigurationSerializable.
 
 Here's the yaml
-```
+
+```yaml
 # this is the yaml format inbuilt from the Location class
 location:
   ==: org.bukkit.Location
